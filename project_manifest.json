@@ -1,8 +1,8 @@
 {
   "project": "Geospatial Site Selection & Market Expansion Intelligence",
   "status": "READY_FOR_REVIEW_NOT_PUBLISHED",
-  "file_count": 175,
-  "total_bytes": 18995737,
+  "file_count": 176,
+  "total_bytes": 19003880,
   "hash_ledger_exclusions": [
     ".coverage",
     "Geospatial_Site_Selection_Market_Expansion_Intelligence_READY_FOR_REVIEW.zip",
@@ -548,8 +548,8 @@
     },
     {
       "path": "excel/Istanbul_Location_Evaluation_Scenario_Workbook.xlsx",
-      "bytes": 54159,
-      "sha256": "e8c3f0155b4028905a624b728310acfe57815979fec3f713ee725f0fbfd8001b"
+      "bytes": 54560,
+      "sha256": "e4ed9d1cbb07b77a2cefecbe4f0f53e159510f689253f41d2de89186d12b7273"
     },
     {
       "path": "k8s/api.yaml",
@@ -678,8 +678,8 @@
     },
     {
       "path": "presentation/Istanbul_Geospatial_Market_Expansion_Executive_Deck.pptx",
-      "bytes": 1688884,
-      "sha256": "5f06c18f162176c548a68ff9660429ba9c28c609216bd6c0f56f85e9da1fe1ad"
+      "bytes": 1694298,
+      "sha256": "f40e08938d76b0ba0104a66defb031e2cda1eb0b5287922bc2a83754f420ec71"
     },
     {
       "path": "pyproject.toml",
@@ -860,6 +860,11 @@
       "path": "tests/test_compare_outputs.py",
       "bytes": 2644,
       "sha256": "05042d76511b558517668a1cdc4fc7c5133a7cdff26fc1921a60e274a49d7951"
+    },
+    {
+      "path": "tests/test_deliverable_consistency.py",
+      "bytes": 2328,
+      "sha256": "4c824a171ce3b9e4dd0e1074367f0854a382fe3915e3040df0e787dd00bb0221"
     },
     {
       "path": "tests/test_geo_and_quality.py",
