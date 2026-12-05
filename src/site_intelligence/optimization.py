@@ -168,6 +168,14 @@ def optimize_portfolios(
         solver = pulp.PULP_CBC_CMD(msg=False, threads=1, options=["randomSeed 20260729"])
         status_code = problem.solve(solver)
         status = pulp.LpStatus[status_code]
+        if status != "Optimal":
+            # CBC still leaves values on the variables of an infeasible or unsolved model;
+            # reading them recommended a portfolio that broke the budget, store-count or
+            # EBIT-floor constraints while the summary only said "Infeasible".
+            raise ValueError(
+                f"scenario {scenario_name!r} has no optimal portfolio (solver status: {status}); "
+                "relax the budget, store count or minimum portfolio EBIT"
+            )
         selected = [
             candidate_id for candidate_id in candidate_ids if pulp.value(select[candidate_id]) > 0.5
         ]
