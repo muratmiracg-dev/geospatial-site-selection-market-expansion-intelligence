@@ -114,6 +114,29 @@ def test_optimizer_does_not_recommend_a_loss_making_portfolio() -> None:
     assert summary["portfolio_expected_ebit_try_m"] >= 0
 
 
+def test_infeasible_scenario_fails_instead_of_recommending_a_portfolio() -> None:
+    import pytest
+
+    from site_intelligence.optimization import optimize_portfolios
+
+    candidates, geodata, existing, grid, cache, scenario = _toy_problem()
+    # No portfolio reaches TRY 100m EBIT. The solver reports "Infeasible" but used to
+    # leave B selected, and B (TRY 2m EBIT) was returned as the recommendation.
+    with pytest.raises(ValueError, match="no optimal portfolio.*Infeasible"):
+        optimize_portfolios(
+            candidates,
+            geodata,
+            existing,
+            grid,
+            cache,
+            {},
+            scenario,
+            minimum_distance_km=0.0,
+            coverage_minutes=10,
+            minimum_portfolio_ebit_try_m=100.0,
+        )
+
+
 def test_checked_in_scenarios_do_not_lose_money(project_root) -> None:
     import pandas as pd
 
