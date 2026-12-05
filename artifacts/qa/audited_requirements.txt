@@ -49,7 +49,7 @@ defusedxml==0.7.1
     # via py-serializable
 fastapi==0.141.0
     # via istanbul-site-intelligence
-filelock==4.2.9
+filelock==4.3.3
     # via cachecontrol
 folium==0.20.0
     # via istanbul-site-intelligence

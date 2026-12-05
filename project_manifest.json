@@ -269,7 +269,7 @@
     {
       "path": "artifacts/qa/audited_requirements.txt",
       "bytes": 6057,
-      "sha256": "17e93862f94a67ad2a9d82f58dcbc5cdba15f403ee87991096dc6191a9e3dc7b"
+      "sha256": "8c64b9737eb544c1004278a958250e14f361c87e4d12a838bedecdda2f2d2c1f"
     },
     {
       "path": "artifacts/qa/coverage.json",
@@ -889,7 +889,7 @@
     {
       "path": "uv.lock",
       "bytes": 155855,
-      "sha256": "4d55363df513b5f5f4d9f5006491ebb67a5dd772718c784ccb07aa094e4cff85"
+      "sha256": "8b25e253a44521b563a62d1acae4bcbb2674a985ef6df1f38684b1da6f26251e"
     }
   ]
 }
