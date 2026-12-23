@@ -2,7 +2,7 @@
   "project": "Geospatial Site Selection & Market Expansion Intelligence",
   "status": "READY_FOR_REVIEW_NOT_PUBLISHED",
   "file_count": 176,
-  "total_bytes": 19005176,
+  "total_bytes": 19005172,
   "hash_ledger_exclusions": [
     ".coverage",
     "Geospatial_Site_Selection_Market_Expansion_Intelligence_READY_FOR_REVIEW.zip",
@@ -683,8 +683,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 2074,
-      "sha256": "7990b5245de5c879866040bb1a3644bbbff23da2aefec5aeba60648dbaf33fd2"
+      "bytes": 2073,
+      "sha256": "8e9b25f315bed12f0f14b5e2634643e1b1edd805df24a7e74bab3971bbba2e40"
     },
     {
       "path": "report/Istanbul_Geospatial_Site_Selection_Methodology_Governance_Report.pdf",
@@ -888,8 +888,8 @@
     },
     {
       "path": "uv.lock",
-      "bytes": 155855,
-      "sha256": "8b25e253a44521b563a62d1acae4bcbb2674a985ef6df1f38684b1da6f26251e"
+      "bytes": 155852,
+      "sha256": "c65bed270d23df1b9fdf22334fc3f87b284f4370862a4a6c5cc6816da31787b6"
     }
   ]
 }
